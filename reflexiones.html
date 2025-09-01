@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reflexiones sobre Ética en IA</title>
+    <link rel="stylesheet" href="/actividad ia/ia.css">
+    <link rel="stylesheet" href="/actividad ia/reflex.js">
+</head>
+<body>
+    <header class="nav">
+        <H1>la IA</H1>
+        <a href="/actividad ia/ia.html">inicio</a>
+        <a href="/actividad ia/consejos.html">consejos</a>
+        <a href="/actividad ia/casos.html">casos de estudio</a>
+        <a href="/actividad ia/recur.html">Recursos y Enlaces</a>
+    </header>
+    <div class="container">
+        <div class="form-container">
+            <h2>Envía tu reflexión</h2>
+            <div id="alert" class="alert" style="display: none;"></div>
+            
+            <form id="reflexionForm">
+                <div class="form-group">
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Tu nombre completo">
+                </div>
+                
+                <div class="form-group">
+                    <label for="correo">Correo electrónico:</label>
+                    <input type="email" id="correo" name="correo" placeholder="tu.correo@ejemplo.com">
+                </div>
+                
+                <div class="form-group">
+                    <label for="mensaje">Tu reflexión:</label>
+                    <textarea id="mensaje" name="mensaje" placeholder="Comparte tus pensamientos sobre el uso ético de la IA..."></textarea>
+                </div>
+                
+                <button type="submit">Enviar reflexión</button>
+            </form>
+        </div>
+
+        <div class="reflexiones-container">
+            <h2>Reflexiones recibidas</h2>
+            <div id="reflexiones-list" class="reflexiones-list">
+            </div>
+            <button id="borrar-mensajes">Borrar todos los mensajes</button>
+        </div>
+    </div>
+    <footer>
+        <p>© 2023 - Ética en Inteligencia Artificial | reflexiones</p>
+    </footer>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
